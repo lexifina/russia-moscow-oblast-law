@@ -1,0 +1,17 @@
+{
+ "corpus": "ru/moscow-oblast/acts",
+ "path": "russia/moscow-oblast/acts",
+ "acts": 281,
+ "future_branch": "budushchee",
+ "publisher": "Московская областная Дума (mosoblduma.ru)",
+ "name": "Moscow Oblast",
+ "code": "RU-MOS",
+ "language": "ru",
+ "coverage": "281 acts, 281 dated versions from 2012-07-25 to 2026-09-15; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2012-07-25",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Московская областная Дума (mosoblduma.ru).",
+ "in_force_trailer": "In-force"
+}
